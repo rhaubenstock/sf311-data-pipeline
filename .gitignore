@@ -1,0 +1,47 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment variables / secrets
+.env
+.env.*
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Logs
+*.log
+logs/
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Generated data outputs
+data/raw/*
+data/clean/*
+data/marts/*
+
+# Keep folder structure
+!data/raw/
+!data/clean/
+!data/marts/
+
+!data/raw/.gitkeep
+!data/clean/.gitkeep
+!data/marts/.gitkeep
+
+# Notebook checkpoints, if you add notebooks later
+.ipynb_checkpoints/
